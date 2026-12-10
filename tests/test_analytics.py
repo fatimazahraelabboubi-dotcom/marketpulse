@@ -5,6 +5,7 @@ from analytics import (
     calculate_base_100,
     calculate_period_return,
     calculate_relative_performance,
+    max_price,
 )
 
 
@@ -56,3 +57,8 @@ def test_calculate_base_100_starts_at_100_and_keeps_the_return():
     assert result[0]["value"] == pytest.approx(100.0)
     assert result[-1]["value"] == pytest.approx(106.48)
     assert [row["ticker"] for row in result] == ["AAA", "AAA", "AAA"]
+
+
+def test_max_price_nominal():
+    resultat = max_price([10.0, 25.5, 18.0])
+    assert resultat == pytest.approx(25.5)
