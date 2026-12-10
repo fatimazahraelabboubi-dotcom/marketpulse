@@ -43,3 +43,8 @@ def calculate_base_100(prices):
         )
 
     return result
+
+
+def max_price(prices: list[float]) -> float:
+    """Retourne la valeur maximale d'une liste de prix."""
+    return max(prices)
