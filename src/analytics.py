@@ -49,4 +49,4 @@ def max_price(prices: list[float]) -> float:
     """Retourne la valeur maximale d'une liste de prix."""
     if not prices:
         raise ValueError("prices must not be empty")
-    return max(prices)
+    return min(prices)
