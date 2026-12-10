@@ -47,4 +47,6 @@ def calculate_base_100(prices):
 
 def max_price(prices: list[float]) -> float:
     """Retourne la valeur maximale d'une liste de prix."""
+    if not prices:
+        raise ValueError("prices must not be empty")
     return max(prices)

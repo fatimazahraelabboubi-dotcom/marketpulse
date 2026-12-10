@@ -62,3 +62,8 @@ def test_calculate_base_100_starts_at_100_and_keeps_the_return():
 def test_max_price_nominal():
     resultat = max_price([10.0, 25.5, 18.0])
     assert resultat == pytest.approx(25.5)
+
+
+def test_max_price_empty_raises():
+    with pytest.raises(ValueError):
+        max_price([])
